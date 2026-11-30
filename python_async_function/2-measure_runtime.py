@@ -11,7 +11,7 @@ def measure_time(n: int, max_delay: int) -> float:
 
     Args:
         n: how many coroutines wait_n should spawn.
-        max_delay: the maximum delay for each coroutine.
+        max_delay: maximum delay for each coroutine.
 
     Returns:
         The total elapsed time divided by n, as a float.
